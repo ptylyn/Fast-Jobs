@@ -1,0 +1,170 @@
+F:\0. Thao\Website\Jobs\Jobs\bin\Jobs.dll.config
+F:\0. Thao\Website\Jobs\Jobs\bin\Jobs.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\Jobs.pdb
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\csc.exe
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\csc.exe.config
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\csc.rsp
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\csi.exe
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\csi.exe.config
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\csi.rsp
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\gcsc.exe
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\gcsc.ico
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\Microsoft.CodeAnalysis.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\Microsoft.CSharp.Core.targets
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\Microsoft.Managed.Core.targets
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\Microsoft.VisualBasic.Core.targets
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\Microsoft.Win32.Primitives.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.AppContext.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.Collections.Immutable.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.Console.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.Diagnostics.StackTrace.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.Globalization.Calendars.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.IO.Compression.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.IO.Compression.ZipFile.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.IO.FileSystem.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.IO.FileSystem.Primitives.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.Net.Http.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.Net.Sockets.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.Reflection.Metadata.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.Security.Cryptography.Encoding.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.Security.Cryptography.Primitives.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.Text.Encoding.CodePages.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.Threading.Tasks.Extensions.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.ValueTuple.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.Xml.ReaderWriter.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.Xml.XmlDocument.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.Xml.XPath.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\System.Xml.XPath.XDocument.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\vbc.exe
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\vbc.exe.config
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\vbc.rsp
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\VBCSCompiler.exe
+F:\0. Thao\Website\Jobs\Jobs\bin\roslyn\VBCSCompiler.exe.config
+F:\0. Thao\Website\Jobs\Jobs\bin\Antlr3.Runtime.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\Microsoft.Web.Infrastructure.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\Newtonsoft.Json.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\System.Web.Helpers.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\System.Web.Mvc.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\System.Web.Optimization.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\System.Web.Razor.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\System.Web.WebPages.Deployment.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\System.Web.WebPages.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\System.Web.WebPages.Razor.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\WebGrease.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\System.Web.Helpers.xml
+F:\0. Thao\Website\Jobs\Jobs\bin\System.Web.Mvc.xml
+F:\0. Thao\Website\Jobs\Jobs\bin\System.Web.Optimization.xml
+F:\0. Thao\Website\Jobs\Jobs\bin\System.Web.Razor.xml
+F:\0. Thao\Website\Jobs\Jobs\bin\System.Web.WebPages.xml
+F:\0. Thao\Website\Jobs\Jobs\bin\System.Web.WebPages.Deployment.xml
+F:\0. Thao\Website\Jobs\Jobs\bin\System.Web.WebPages.Razor.xml
+F:\0. Thao\Website\Jobs\Jobs\bin\Newtonsoft.Json.xml
+F:\0. Thao\Website\Jobs\Jobs\bin\Antlr3.Runtime.pdb
+F:\0. Thao\Website\Jobs\Jobs\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+F:\0. Thao\Website\Jobs\Jobs\obj\Debug\Jobs.csproj.AssemblyReference.cache
+F:\0. Thao\Website\Jobs\Jobs\obj\Debug\Jobs.csproj.CoreCompileInputs.cache
+F:\0. Thao\Website\Jobs\Jobs\obj\Debug\Jobs.csproj.CopyComplete
+F:\0. Thao\Website\Jobs\Jobs\obj\Debug\Jobs.dll
+F:\0. Thao\Website\Jobs\Jobs\obj\Debug\Jobs.pdb
+F:\0. Thao\Website\Jobs\Jobs\bin\PagedList.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\PagedList.Mvc.dll
+F:\0. Thao\Website\Jobs\Jobs\bin\PagedList.xml
+F:\0. Thao\Website\Jobs\Jobs\bin\PagedList.Mvc.xml
+D:\Jobs\Jobs\bin\Jobs.dll.config
+D:\Jobs\Jobs\bin\Jobs.dll
+D:\Jobs\Jobs\bin\Jobs.pdb
+D:\Jobs\Jobs\bin\roslyn\csc.exe
+D:\Jobs\Jobs\bin\roslyn\csc.exe.config
+D:\Jobs\Jobs\bin\roslyn\csc.rsp
+D:\Jobs\Jobs\bin\roslyn\csi.exe
+D:\Jobs\Jobs\bin\roslyn\csi.exe.config
+D:\Jobs\Jobs\bin\roslyn\csi.rsp
+D:\Jobs\Jobs\bin\roslyn\gcsc.exe
+D:\Jobs\Jobs\bin\roslyn\gcsc.ico
+D:\Jobs\Jobs\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Jobs\Jobs\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Jobs\Jobs\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Jobs\Jobs\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Jobs\Jobs\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Jobs\Jobs\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Jobs\Jobs\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Jobs\Jobs\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Jobs\Jobs\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Jobs\Jobs\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Jobs\Jobs\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Jobs\Jobs\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Jobs\Jobs\bin\roslyn\System.AppContext.dll
+D:\Jobs\Jobs\bin\roslyn\System.Collections.Immutable.dll
+D:\Jobs\Jobs\bin\roslyn\System.Console.dll
+D:\Jobs\Jobs\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Jobs\Jobs\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Jobs\Jobs\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Jobs\Jobs\bin\roslyn\System.Globalization.Calendars.dll
+D:\Jobs\Jobs\bin\roslyn\System.IO.Compression.dll
+D:\Jobs\Jobs\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Jobs\Jobs\bin\roslyn\System.IO.FileSystem.dll
+D:\Jobs\Jobs\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Jobs\Jobs\bin\roslyn\System.Net.Http.dll
+D:\Jobs\Jobs\bin\roslyn\System.Net.Sockets.dll
+D:\Jobs\Jobs\bin\roslyn\System.Reflection.Metadata.dll
+D:\Jobs\Jobs\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Jobs\Jobs\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Jobs\Jobs\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Jobs\Jobs\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Jobs\Jobs\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Jobs\Jobs\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Jobs\Jobs\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Jobs\Jobs\bin\roslyn\System.ValueTuple.dll
+D:\Jobs\Jobs\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Jobs\Jobs\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Jobs\Jobs\bin\roslyn\System.Xml.XPath.dll
+D:\Jobs\Jobs\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Jobs\Jobs\bin\roslyn\vbc.exe
+D:\Jobs\Jobs\bin\roslyn\vbc.exe.config
+D:\Jobs\Jobs\bin\roslyn\vbc.rsp
+D:\Jobs\Jobs\bin\roslyn\VBCSCompiler.exe
+D:\Jobs\Jobs\bin\roslyn\VBCSCompiler.exe.config
+D:\Jobs\Jobs\bin\Antlr3.Runtime.dll
+D:\Jobs\Jobs\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Jobs\Jobs\bin\Microsoft.Web.Infrastructure.dll
+D:\Jobs\Jobs\bin\Newtonsoft.Json.dll
+D:\Jobs\Jobs\bin\PagedList.dll
+D:\Jobs\Jobs\bin\PagedList.Mvc.dll
+D:\Jobs\Jobs\bin\System.Web.Helpers.dll
+D:\Jobs\Jobs\bin\System.Web.Mvc.dll
+D:\Jobs\Jobs\bin\System.Web.Optimization.dll
+D:\Jobs\Jobs\bin\System.Web.Razor.dll
+D:\Jobs\Jobs\bin\System.Web.WebPages.Deployment.dll
+D:\Jobs\Jobs\bin\System.Web.WebPages.dll
+D:\Jobs\Jobs\bin\System.Web.WebPages.Razor.dll
+D:\Jobs\Jobs\bin\WebGrease.dll
+D:\Jobs\Jobs\bin\PagedList.xml
+D:\Jobs\Jobs\bin\PagedList.Mvc.xml
+D:\Jobs\Jobs\bin\System.Web.Helpers.xml
+D:\Jobs\Jobs\bin\System.Web.Mvc.xml
+D:\Jobs\Jobs\bin\System.Web.Optimization.xml
+D:\Jobs\Jobs\bin\System.Web.Razor.xml
+D:\Jobs\Jobs\bin\System.Web.WebPages.xml
+D:\Jobs\Jobs\bin\System.Web.WebPages.Deployment.xml
+D:\Jobs\Jobs\bin\System.Web.WebPages.Razor.xml
+D:\Jobs\Jobs\bin\Newtonsoft.Json.xml
+D:\Jobs\Jobs\bin\Antlr3.Runtime.pdb
+D:\Jobs\Jobs\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Jobs\Jobs\obj\Debug\Jobs.csproj.AssemblyReference.cache
+D:\Jobs\Jobs\obj\Debug\Jobs.csproj.CoreCompileInputs.cache
+D:\Jobs\Jobs\obj\Debug\Jobs.csproj.CopyComplete
+D:\Jobs\Jobs\obj\Debug\Jobs.dll
+D:\Jobs\Jobs\obj\Debug\Jobs.pdb

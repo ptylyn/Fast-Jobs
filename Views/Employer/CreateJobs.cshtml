@@ -1,0 +1,93 @@
+﻿@*@model Jobs.Models.JobUser*@
+@*@model Jobs.Models.Job*@
+@using Jobs.Models
+
+@{
+    ViewBag.Title = "CreateJobs";
+    Layout = "~/Views/Shared/_LayoutEmployer.cshtml";
+}
+<script src="~/ckeditor/ckeditor.js"></script>
+@if (TempData["message"] != null)
+{
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/js/toastr.min.js"></script>
+    <script type="text/javascript">
+        toastr.success('@TempData["message"]');
+    </script>
+}
+
+@using (Html.BeginForm("CreateJobs", "Employer", FormMethod.Post, new { @enctype = "multipart/form-data" }))
+{
+    <div class="container-fluid" style="background-color: #eee; margin-top:3%">
+        @Html.AntiForgeryToken()
+        <div class="container" style="padding-top: 6%;">
+            <div class="form-group" style="">
+                <div class="col-md-offset-2 col-md-10">
+                    <input type="submit" value="Công việc" class="btn btn-outline-primary" style="border-radius: 4px; font-size: 14px; font-weight: 500; text-transform: inherit;" />
+                    <input type="submit" value="Đăng tuyển" class="btn btn-outline-primary" style="border-radius: 4px; font-size: 14px; font-weight: 500; text-transform: inherit;" />
+                </div>
+            </div>
+        </div>
+        <div class="container py-5" style="background-color: #ffffff; padding-top:30px">
+            <div class="form-horizontal">
+                <h4>JobUser</h4>
+                <hr />
+                @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+
+                <div class="form-group">
+                    <strong>Chọn công ty tuyển dụng</strong>
+                    <div class="col-md-11">
+                        @if (ViewBag.CompanyId != null)
+                        {
+                            @*@Html.DropDownListFor(model => model.createdCompanydata.CompanyID, (SelectList)ViewBag.CompanyId, new { @class = "form-control" })*@
+                            @Html.DropDownList("CompanyId")
+                        }
+                        else
+                        {
+                            <a href="/Employer/CreateCompany">Tạo mới công ty</a>
+                        }
+                        @*@Html.ValidationMessageFor(model => model.createdCompanydata.CompanyID, "", new { @class = "text-danger" })*@
+                        @*<input type="text" size="70" name="sName" value="@ViewBag.Name" class="form-control" required />
+                            @Html.ValidationMessageFor(model => model.Name, "", new { @class = "text-danger" })*@
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <strong>Tên công việc</strong>
+                    <div class="col-md-11">
+                        <input type="text" size="70" name="sName" value="" class="form-control" required />
+                        @*@Html.ValidationMessageFor(model => model.Name, "", new { @class = "text-danger" })*@
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <p>Chọn danh mục công việc</p>
+                    <div class="col-md-11">
+                        @Html.DropDownList("CategoryID")
+                        @if (ViewBag.JobCategoryId != null)
+                        {
+                            @*@Html.DropDownListFor(model => model.jobdata.CategoryID, (SelectList)ViewBag.JobCategoryId, new { @class = "form-control" })*@
+                            @Html.DropDownList("CategoryID")
+                        }
+                        else
+                        {
+                            @*@Html.DropDownListFor(model => model.jobdata.CategoryID, null, new { @class = "form-control" })*@
+                            @*@Html.DropDownList("Null")*@
+                        }
+
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <div class="col-md-offset-2 col-md-10">
+                        <input type="submit" value="Create" class="btn btn-default" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+}
+
+<div>
+    @Html.ActionLink("Back to List", "Index")
+</div>
